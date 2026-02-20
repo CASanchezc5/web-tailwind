@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwinds CSS -->
+    <link rel="stylesheet" href="./output.css" />
+
+    <title>Document</title>
+  </head>
+
+  <body class="min-h-screen flex flex-col">
+    <!-- HEADER MENU -->
+    <header
+      class="w-full h-20 bg-sky-400 flex justify-between items-center p-2 fixed"
+    >
+      <div
+        class="w-50 bg-[#9EC6F3] flex justify-center items-center m-4 p-1 rounded-md"
+      >
+        <a class="text-3xl m-2" href=""
+          ><i class="ri-medicine-bottle-fill text-sky-600"></i>
+          <span class="font-bold text-lg">farmamix</span>
+        </a>
+      </div>
+      <ul class="flex gap-8 m-4">
+        <li class="font-bold"><a href="#aboutus">Sobre Nosotros</a></li>
+        <li class="font-bold"><a href="./pages/products.html">Productos</a></li>
+        <li class="font-bold">
+          <a href="#"><i class="ri-login-box-line"></i>Iniciar Sesión</a>
+        </li>
+        <li class="font-bold">
+          <a href="#"><i class="ri-user-add-line"></i>Registrarse</a>
+        </li>
+      </ul>
+    </header>
+
+    <main class="flex-grow ">
+      <section>
+        <img
+          class="w-full h-[600px] pt-6"
+          src="../assets/img/banner.png"
+          alt="banner medicamentos"
+        />
+      </section>
+      <section class="flex flex-col justify-center items-center">
+        <h1 class="font-bold text-5xl">Farmamix – Tu Aliado en Salud</h1>
+        <div id="aboutus" class="flex flex-col justify-center items-center">
+          <h2 class="text-2xl mt-4">Sobre Nosotros</h2>
+          <div class="flex justify-end items-start m-2 p-2">
+            <img class="w-[200px]" src="../assets/img/about_us.png" alt="" />
+          </div>
+          <p class="p-4">
+            Somos una plataforma confiable y accesible que ofrece una amplia
+            gama de medicamentos y productos de salud. Nos especializamos en
+            brindar soluciones farmacéuticas con un enfoque en la comodidad,
+            rapidez y seguridad para nuestros clientes.
+          </p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <h2 class="text-2xl mt-4">Nuestra Misión</h2>
+          <div class="flex justify-end items-start m-2 p-2">
+            <img class="w-[200px]" src="../assets/img/mision.png" alt="" />
+          </div>
+          <p class="p-4">
+            Facilitar el acceso a medicamentos de calidad a través de una
+            plataforma intuitiva, segura y eficiente, garantizando bienestar y
+            confianza en cada compra.
+          </p>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <h2 class="text-2xl mt-4">Nuestros Valores</h2>
+          <div class="flex justify-end items-start m-2 p-2">
+            <img class="w-[200px]" src="../assets/img/valores.png" alt="" />
+          </div>
+          <div class="flex justify-center items-center">
+            <p class="p-4">
+              <span class="font-bold">Compromiso:</span> Cuidamos tu salud con
+              responsabilidad.
+            </p>
+            <p class="p-4">
+              <span class="font-bold">Calidad:</span> Solo trabajamos con
+              productos certificados.
+            </p>
+            <p class="p-4">
+              <span class="font-bold">Innovación:</span> Ofrecemos una
+              experiencia de compra moderna y segura.
+            </p>
+            <p class="p-4">
+              <span class="font-bold">Atención Personalizada:</span> Nuestro
+              equipo está listo para asesorarte.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col justify-center items-center">
+          <h2 class="text-2xl mt-4">¿Qué Ofrecemos?</h2>
+          <div class="flex justify-end items-start m-2 p-2">
+            <img class="w-[200px]" src="../assets/img/service.png" alt="" />
+          </div>
+          <div class="flex justify-center items-center">
+            <p class="p-4">
+              <span class="font-bold"
+                ><i class="ri-shopping-cart-2-fill text-sky-600"></i
+              ></span>
+              Compra fácil y rápida de medicamentos.
+            </p>
+            <p class="p-4">
+              <span class="font-bold"
+                ><i class="ri-truck-fill text-sky-600"></i
+              ></span>
+              Envío a domicilio seguro y confiable.
+            </p>
+            <p class="p-4">
+              <span class="font-bold"
+                ><i class="ri-todo-line text-sky-600"></i
+              ></span>
+              Información detallada de cada producto.
+            </p>
+            <p class="p-4">
+              <span class="font-bold"
+                ><i class="ri-wechat-2-fill text-sky-600"></i
+              ></span>
+              Nuestro equipo está listo para asesorarte.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="w-full h-[500px] bg-sky-300 mt-5 ">
+      footer
+    </footer>
+  </body>
+</html>

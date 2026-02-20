@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwinds CSS -->
+    <link rel="stylesheet" href="../output.css" />
+
+    <title>Document</title>
+  </head>
+
+  <body class="min-h-screen flex flex-col">
+    <!-- HEADER MENU -->
+    <header
+      class="w-full h-20 bg-sky-400 flex justify-between items-center p-2 "
+    >
+      <div
+        class="w-50 bg-[#9EC6F3] flex justify-center items-center m-4 p-1 rounded-md"
+      >
+        <a class="text-3xl m-2" href="../index.html"
+          ><i class="ri-medicine-bottle-fill text-sky-600"></i>
+          <span class="font-bold text-lg">farmamix</span>
+        </a>
+      </div>
+      <ul class="flex gap-8 m-4">
+        <li class="font-bold"><a href="#aboutus">Sobre Nosotros</a></li>
+        <li class="font-bold"><a href="#">Productos</a></li>
+        <li class="font-bold">
+          <a href="#"><i class="ri-login-box-line"></i>Iniciar Sesión</a>
+        </li>
+        <li class="font-bold">
+          <a href="#"><i class="ri-user-add-line"></i>Registrarse</a>
+        </li>
+      </ul>
+    </header>
+
+    <main class="mt-5 flex-grow">
+      <h1 class="flex justify-center items-center font-bold text-5xl">Productos</h1>
+      <!-- CARD -->
+       
+      <section
+        class=" mt-[100px] bg-[#221e1e] text-white rounded-2xl p-6 flex flex-col items-center gap-6 transition-all duration-300 mx-14 md:flex-row"
+      >
+        <div
+          class="w-48 h-48 rounded-full overflow-hidden border-[12.5px] border-[#221e1e] -mt-32 sm:w-[330px] sm:h-[290px] sm:rounded-[20px] sm:border-0 transition-all duration-300 ease-in-out md:mt-[25px] md:ml-[-60px] md:mb-[25px]"
+        >
+          <img class="w-full h-full object-cover" src="https://img.freepik.com/vector-gratis/medicina-diseno-plano_1212-670.jpg?t=st=1744245853~exp=1744249453~hmac=50ff84746ffec8bb315b4f602aa1cd0175b0a7aabb6ee35aefb90ad91d98f4b5&w=740" />
+        </div>
+        <div class="mt-5 flex flex-col items-start text-left max-w-lg">
+          <h2 class="text-3xl font-bold">Titulo</h2>
+          <span class="text-lg opacity-70">Subtitulo</span>
+          <p class="text-sm mt-2 text-gray-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tempora asperiores cumque perspiciatis facilis, dicta dolorem autem enim quisquam, velit quaerat ullam quas nostrum maiores natus veniam corrupti voluptas ipsam.
+          Officiis vitae vero blanditiis quos nemo id? Sed impedit maxime saepe explicabo aperiam, nesciunt dolor autem ea nulla eaque ad, repellendus vero praesentium. Iusto nobis sapiente omnis reprehenderit alias corrupti!</p>
+        </div>
+        <div class="flex mt-4 gap-3">
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-capsule-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-heart-pulse-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-syringe-fill"></i></a
+          >
+        </div>
+      </section>
+      <section
+        class=" mt-[100px] bg-[#221e1e] text-white rounded-2xl p-6 flex flex-col items-center gap-6 transition-all duration-300 mx-14 md:flex-row"
+      >
+        <div
+          class="w-48 h-48 rounded-full overflow-hidden border-[12.5px] border-[#221e1e] -mt-32 sm:w-[330px] sm:h-[290px] sm:rounded-[20px] sm:border-0 transition-all duration-300 ease-in-out md:mt-[25px] md:ml-[-60px] md:mb-[25px]"
+        >
+          <img class="w-full h-full object-cover" src="https://img.freepik.com/vector-gratis/plano-3d-isometrica-farmacia-farmacia-farmacia_126523-1607.jpg?t=st=1744245989~exp=1744249589~hmac=f6564fc2bfe9fcf72b60180c7049529838f6224f4295e44d796d7cac3dd000d6&w=740" />
+        </div>
+        <div class="mt-5 flex flex-col items-start text-left max-w-lg">
+          <h2 class="text-3xl font-bold">Titulo</h2>
+          <span class="text-lg opacity-70">Subtitulo</span>
+          <p class="text-sm mt-2 text-gray-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tempora asperiores cumque perspiciatis facilis, dicta dolorem autem enim quisquam, velit quaerat ullam quas nostrum maiores natus veniam corrupti voluptas ipsam.
+          Officiis vitae vero blanditiis quos nemo id? Sed impedit maxime saepe explicabo aperiam, nesciunt dolor autem ea nulla eaque ad, repellendus vero praesentium. Iusto nobis sapiente omnis reprehenderit alias corrupti!</p>
+        </div>
+        <div class="flex mt-4 gap-3">
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-capsule-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-heart-pulse-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-syringe-fill"></i></a
+          >
+        </div>
+      </section>
+      <section
+        class=" mt-[100px] bg-[#221e1e] text-white rounded-2xl p-6 flex flex-col items-center gap-6 transition-all duration-300 mx-14 md:flex-row"
+      >
+        <div
+          class="w-48 h-48 rounded-full overflow-hidden border-[12.5px] border-[#221e1e] -mt-32 sm:w-[330px] sm:h-[290px] sm:rounded-[20px] sm:border-0 transition-all duration-300 ease-in-out md:mt-[25px] md:ml-[-60px] md:mb-[25px]"
+        >
+          <img class="w-full h-full object-cover" src="https://img.freepik.com/vector-gratis/concepto-cura-virus-ilustrado_23-2148508689.jpg?t=st=1744246084~exp=1744249684~hmac=37ddbb08e8e240a8dc9713227d0f15a0da40f3cebaccc5dbe59f5a5153410913&w=740" />
+        </div>
+        <div class="mt-5 flex flex-col items-start text-left max-w-lg">
+          <h2 class="text-3xl font-bold">Titulo</h2>
+          <span class="text-lg opacity-70">Subtitulo</span>
+          <p class="text-sm mt-2 text-gray-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tempora asperiores cumque perspiciatis facilis, dicta dolorem autem enim quisquam, velit quaerat ullam quas nostrum maiores natus veniam corrupti voluptas ipsam.
+          Officiis vitae vero blanditiis quos nemo id? Sed impedit maxime saepe explicabo aperiam, nesciunt dolor autem ea nulla eaque ad, repellendus vero praesentium. Iusto nobis sapiente omnis reprehenderit alias corrupti!</p>
+        </div>
+        <div class="flex mt-4 gap-3">
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-capsule-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-heart-pulse-fill"></i></a
+          >
+          <a
+            class="w-[50px] h-[50px] flex items-center justify-center bg-[#363234] rounded-full hover:scale-110 cursor-pointer transition-transform duration-300 ease-in-out"
+            ><i class="ri-syringe-fill"></i></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class= "w-full h-[100px] bg-sky-300 mt-5">
+      footer
+    </footer>
+  </body>
+</html>
